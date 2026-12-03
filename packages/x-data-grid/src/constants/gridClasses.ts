@@ -717,6 +717,10 @@ export interface GridClasses {
    */
   root: string;
   /**
+   * Styles applied to the placeholder rendered while the grid defers rendering until it is near the viewport.
+   */
+  rootPlaceholder: string;
+  /**
    * Styles applied to the root element if density is "standard" (default).
    */
   'root--densityStandard': string;
@@ -1399,6 +1403,7 @@ export const gridClasses = generateUtilityClasses<GridClassKey>('MuiDataGrid', [
   'overlay',
   'overlayWrapper',
   'root',
+  'rootPlaceholder',
   'virtualizer--layoutControlled',
   'rowCount',
   'rowReorderIcon',

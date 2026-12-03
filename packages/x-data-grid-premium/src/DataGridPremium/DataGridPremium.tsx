@@ -1874,6 +1874,13 @@ DataGridPremiumRaw.propTypes /* remove-proptypes */ = {
    */
   treeData: PropTypes.bool,
   /**
+   * If `true`, the Data Grid defers rendering its DOM until it is near the viewport or the browser is idle.
+   * Until then, an empty placeholder with the same size as the grid is rendered.
+   * The grid state and `apiRef` are initialized immediately.
+   * Ignored when `autoHeight` is `true`.
+   */
+  unstable_deferRenderingUntilVisible: PropTypes.bool,
+  /**
    * If `true`, the Data Grid enables column virtualization when `getRowHeight` is set to `() => 'auto'`.
    * By default, column virtualization is disabled when dynamic row height is enabled to measure the row height correctly.
    * For datasets with a large number of columns, this can cause performance issues.

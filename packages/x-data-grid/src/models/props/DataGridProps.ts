@@ -525,6 +525,13 @@ export interface DataGridPropsWithoutDefaultValue<
    */
   height?: number | string;
   /**
+   * If `true`, the Data Grid defers rendering its DOM until it is near the viewport or the browser is idle.
+   * Until then, an empty placeholder with the same size as the grid is rendered.
+   * The grid state and `apiRef` are initialized immediately.
+   * Ignored when `autoHeight` is `true`.
+   */
+  unstable_deferRenderingUntilVisible?: boolean;
+  /**
    * Function that applies CSS classes dynamically on cells.
    * @param {GridCellParams} params With all properties from [[GridCellParams]].
    * @returns {string} The CSS class to apply to the cell.

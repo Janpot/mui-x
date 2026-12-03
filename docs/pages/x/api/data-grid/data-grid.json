@@ -516,6 +516,7 @@
       },
       "default": "\"none\""
     },
+    "unstable_deferRenderingUntilVisible": { "type": { "name": "bool" } },
     "virtualizeColumnsWithAutoRowHeight": { "type": { "name": "bool" }, "default": "false" }
   },
   "name": "DataGrid",
@@ -2308,6 +2309,12 @@
       "key": "root--formulaReferencePicking",
       "className": "MuiDataGrid-root--formulaReferencePicking",
       "description": "Styles applied to the root element while a click on a cell writes a reference into the formula being edited (Premium formulas).",
+      "isGlobal": false
+    },
+    {
+      "key": "rootPlaceholder",
+      "className": "MuiDataGrid-rootPlaceholder",
+      "description": "Styles applied to the placeholder rendered while the grid defers rendering until it is near the viewport.",
       "isGlobal": false
     },
     {

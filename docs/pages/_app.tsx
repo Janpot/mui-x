@@ -25,6 +25,18 @@ import { fontClasses as _fontClasses } from '@mui/internal-core-docs/nextFonts';
 import translationsJson from '../translations/translations.json';
 import translationsZhJson from '../translations/translations-zh.json';
 
+// Prototype-only: opt in to deferred Data Grid rendering with `localStorage.muiXDeferGridRendering = '1'`.
+if (typeof window !== 'undefined') {
+  try {
+    if (window.localStorage.getItem('muiXDeferGridRendering') === '1') {
+      // eslint-disable-next-line no-underscore-dangle
+      (globalThis as any).__MUI_X_DEFER_GRID_RENDERING__ = true;
+    }
+  } catch {
+    // Storage can be unavailable (private mode, blocked site data).
+  }
+}
+
 // Workaround: turbopack's pages-router Custom App detection misfires when
 // `_app.tsx` re-exports an imported binding (`export ... from`, or
 // `import { x }; export { x }`), which makes turbopack reject the file as the
